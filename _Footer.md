@@ -1,0 +1,1 @@
+[Minuta 16-09](https://docs.google.com/document/d/1JCWy2_uvPc-6z6I6JEGNj3g5KxNRdZOe/edit?usp=drive_link&ouid=115038513745845083165&rtpof=true&sd=true)
